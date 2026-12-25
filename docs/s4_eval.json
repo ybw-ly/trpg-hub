@@ -1,0 +1,318 @@
+{
+ "time": "2026-12-20 13:13:49",
+ "local": {
+  "total": 2064,
+  "classified_system": 1132,
+  "unknown_system": 928,
+  "by_source": {
+   "电子书·桌游（主库）": {
+    "count": 1685,
+    "bytes": 16452384528
+   },
+   "EPUB书库·桌游（转换版）": {
+    "count": 312,
+    "bytes": 5206465697
+   },
+   "G-跑团素材": {
+    "count": 67,
+    "bytes": 874899627
+   }
+  },
+  "top_systems": {
+   "其他/未分类": 928,
+   "匕首之心/Daggerheart": 310,
+   "赛博朋克RED": 309,
+   "D&D/龙与地下城": 121,
+   "三界宙/Cosmere": 121,
+   "母舰/Mothership": 110,
+   "World of Darkness/黑暗世界": 60,
+   "Delta Green/绿色三角洲": 44
+  },
+  "top_types": {
+   "地图/图片": 681,
+   "规则书/核心": 639,
+   "其他/未分类": 262,
+   "模组/冒险": 203,
+   "人物卡/表单": 161,
+   "合集/归档": 47,
+   "素材/工具": 31,
+   "视频": 19
+  },
+  "duplicate_ids": 0,
+  "entries": 28,
+  "lantern_units": 44,
+  "notes": 22
+ },
+ "holdout": {
+  "n": 11,
+  "system_accuracy": 1.0,
+  "type_accuracy": 1.0,
+  "rows": [
+   {
+    "name": "01[中文模组]影之墓穴.epub",
+    "expected_system": "其他/未分类",
+    "got_system": "其他/未分类",
+    "system_ok": true,
+    "expected_type": "模组/冒险",
+    "got_type": "模组/冒险",
+    "type_ok": true
+   },
+   {
+    "name": "[COC模组翻译]黑水溪-Blackwater Creek.epub",
+    "expected_system": "COC/克苏鲁的呼唤",
+    "got_system": "COC/克苏鲁的呼唤",
+    "system_ok": true,
+    "expected_type": "模组/冒险",
+    "got_type": "模组/冒险",
+    "type_ok": true
+   },
+   {
+    "name": "克苏鲁的呼唤第七版守秘人规则书.epub",
+    "expected_system": "COC/克苏鲁的呼唤",
+    "got_system": "COC/克苏鲁的呼唤",
+    "system_ok": true,
+    "expected_type": "规则书/核心",
+    "got_type": "规则书/核心",
+    "type_ok": true
+   },
+   {
+    "name": "龙与地下城 玩家手册 2024.epub",
+    "expected_system": "D&D/龙与地下城",
+    "got_system": "D&D/龙与地下城",
+    "system_ok": true,
+    "expected_type": "规则书/核心",
+    "got_type": "规则书/核心",
+    "type_ok": true
+   },
+   {
+    "name": "匕首之心（玩家手册-翻译版）.epub",
+    "expected_system": "匕首之心/Daggerheart",
+    "got_system": "匕首之心/Daggerheart",
+    "system_ok": true,
+    "expected_type": "规则书/核心",
+    "got_type": "规则书/核心",
+    "type_ok": true
+   },
+   {
+    "name": "Mothership 1E - Players Survival Guide.epub",
+    "expected_system": "母舰/Mothership",
+    "got_system": "母舰/Mothership",
+    "system_ok": true,
+    "expected_type": "规则书/核心",
+    "got_type": "规则书/核心",
+    "type_ok": true
+   },
+   {
+    "name": "赛博朋克红2.50.15规则书精修版.epub",
+    "expected_system": "赛博朋克RED",
+    "got_system": "赛博朋克RED",
+    "system_ok": true,
+    "expected_type": "规则书/核心",
+    "got_type": "规则书/核心",
+    "type_ok": true
+   },
+   {
+    "name": "DeltaGreen-CharacterSheet-v0.4.6.zip",
+    "expected_system": "Delta Green/绿色三角洲",
+    "got_system": "Delta Green/绿色三角洲",
+    "system_ok": true,
+    "expected_type": "人物卡/表单",
+    "got_type": "人物卡/表单",
+    "type_ok": true
+   },
+   {
+    "name": "[日文模组]白骨国度.epub",
+    "expected_system": "其他/未分类",
+    "got_system": "其他/未分类",
+    "system_ok": true,
+    "expected_type": "模组/冒险",
+    "got_type": "模组/冒险",
+    "type_ok": true
+   },
+   {
+    "name": "量子力学.epub",
+    "expected_system": "其他/未分类",
+    "got_system": "其他/未分类",
+    "system_ok": true,
+    "expected_type": "其他/未分类",
+    "got_type": "其他/未分类",
+    "type_ok": true
+   },
+   {
+    "name": "2024DMG灰鹰地图.jpg",
+    "expected_system": "D&D/龙与地下城",
+    "got_system": "D&D/龙与地下城",
+    "system_ok": true,
+    "expected_type": "地图/图片",
+    "got_type": "地图/图片",
+    "type_ok": true
+   }
+  ]
+ },
+ "intel": {
+  "total": 397,
+  "duplicate_uid": 0,
+  "duplicate_url": 0,
+  "empty_summary": 0,
+  "missing_published_at": 39,
+  "free_count": 171,
+  "free_ratio": 0.431,
+  "by_source": [
+   {
+    "source": "enworld",
+    "c": 40,
+    "f": 0
+   },
+   {
+    "source": "itch-ttrpg",
+    "c": 34,
+    "f": 27
+   },
+   {
+    "source": "dicebreaker",
+    "c": 30,
+    "f": 0
+   },
+   {
+    "source": "github-tabletop-rpg",
+    "c": 30,
+    "f": 30
+   },
+   {
+    "source": "github-trpg",
+    "c": 30,
+    "f": 30
+   },
+   {
+    "source": "icv2",
+    "c": 30,
+    "f": 0
+   },
+   {
+    "source": "itch-osr",
+    "c": 29,
+    "f": 17
+   },
+   {
+    "source": "dmsguild",
+    "c": 25,
+    "f": 1
+   },
+   {
+    "source": "drivethrurpg",
+    "c": 25,
+    "f": 5
+   },
+   {
+    "source": "storytellersvault",
+    "c": 25,
+    "f": 10
+   },
+   {
+    "source": "cnmods",
+    "c": 24,
+    "f": 24
+   },
+   {
+    "source": "dicecho",
+    "c": 23,
+    "f": 23
+   },
+   {
+    "source": "rascal",
+    "c": 15,
+    "f": 0
+   },
+   {
+    "source": "itch-tabletop",
+    "c": 11,
+    "f": 4
+   },
+   {
+    "source": "geeknative",
+    "c": 10,
+    "f": 0
+   },
+   {
+    "source": "boh",
+    "c": 9,
+    "f": 0
+   },
+   {
+    "source": "humble",
+    "c": 7,
+    "f": 0
+   }
+  ],
+  "sources_enabled": 17,
+  "sources_ok": 17
+ },
+ "negative_controls": {
+  "cases": {
+   "cooking_rss_not_misclassified": true,
+   "humble_non_trpg_filtered": true,
+   "misfiled_physics_book_not_trpg": true,
+   "empty_query_intel_zero": true,
+   "path_traversal_blocked": true
+  },
+  "all_pass": true
+ },
+ "residual_risks": [
+  {
+   "id": "kickstarter_cf403",
+   "desc": "Kickstarter 直连/代理均 Cloudflare 403，自动抓取不可用",
+   "handling": "sources.json 置 enabled=false + blocked 说明；仅保留导航入口；未伪造数据"
+  },
+  {
+   "id": "dtrpg_home_403",
+   "desc": "DriveThruRPG / DMs Guild / Storytellers Vault 站点首页对脚本 403，但 /rss.php 新品源 200",
+   "handling": "情报抓取走 rss.php；导航状态如实标『自动探测受限』"
+  },
+  {
+   "id": "itch_tabletop_mixed",
+   "desc": "itch.io tag-tabletop 含卡牌/桌游非 TRPG 作品（首轮 11 条中约 2 条为卡牌/解谜）",
+   "handling": "标题标签+关键词过滤；类别标注『独立/免费』；源头为公共标签 feed，残留噪声已记录"
+  },
+  {
+   "id": "enworld_forum_noise",
+   "desc": "EN World 首页 RSS 含论坛闲聊帖（如影视讨论）",
+   "handling": "归入『行业新闻』并保留来源标签；未做语义过滤（避免误杀），用户可按来源筛选"
+  },
+  {
+   "id": "title_only_classification",
+   "desc": "本地 2064 条仅按路径+文件名规则分类，未读 epub/pdf 正文",
+   "handling": "类别徽章可筛选；未知归『其他/未分类』不臆测；后续可用正文元数据增强"
+  }
+ ],
+ "performance": {
+  "http": {
+   "api_local_q": {
+    "avg_ms": 11.23,
+    "p95_ms": 18.54,
+    "n": 12
+   },
+   "api_local_all": {
+    "avg_ms": 15.75,
+    "p95_ms": 21.15,
+    "n": 12
+   },
+   "api_intel_100": {
+    "avg_ms": 45.72,
+    "p95_ms": 99.54,
+    "n": 12
+   },
+   "api_intel_filtered": {
+    "avg_ms": 41.35,
+    "p95_ms": 86.6,
+    "n": 12
+   },
+   "api_health": {
+    "avg_ms": 34.54,
+    "p95_ms": 87.06,
+    "n": 12
+   }
+  },
+  "scan_local_sec_from_index": 8.26,
+  "local_index_kb": 1527.9
+ }
+}

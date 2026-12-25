@@ -1,0 +1,23 @@
+{
+  "service": "trpg-hub",
+  "name": "跑团资料汇总站 · TRPG Hub",
+  "version": "1.0.0",
+  "host": "127.0.0.1",
+  "port": 8793,
+  "public_host": "trpg.example.com",
+  "proxy": "http://127.0.0.1:7897",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/<IP> Safari/537.36 TrpgHub/1.0",
+  "db_path": "data/intel.db",
+  "local_index": "data/local_index.json",
+  "intel_archive_dir": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive",
+  "intel_scheduler": true,
+  "scheduler_tick_sec": 120,
+  "intel_default_refresh_minutes": 720,
+  "daily_archive_hour": 6,
+  "fetch_timeout": 25,
+  "fetch_workers": 6,
+  "max_items_per_source": 60,
+  "lantern_ports": [57250, 62136],
+  "lantern_entry_url": "http://127.0.0.1:57250/entry",
+  "weave_url": "http://127.0.0.1:5179/"
+}

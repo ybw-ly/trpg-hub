@@ -1,0 +1,53 @@
+{
+  "library_roots": [
+    {
+      "id": "ebook",
+      "label": "电子书·桌游（主库）",
+      "path": "<DRIVE>\\02-Books\\电子书\\桌游",
+      "exclude_top": ["跑团素材_临时"]
+    },
+    {
+      "id": "epub",
+      "label": "EPUB书库·桌游（转换版）",
+      "path": "<DRIVE>\\02-Books\\EPUB书库\\桌游",
+      "exclude_top": []
+    },
+    {
+      "id": "gassets",
+      "label": "G-跑团素材",
+      "path": "<DRIVE>\\03-Assets\\G-跑团素材",
+      "exclude_top": ["trpg-intel-archive"]
+    }
+  ],
+  "file_roots": {
+    "ebook": {"path": "<DRIVE>\\02-Books\\电子书\\桌游", "label": "电子书·桌游（主库）"},
+    "epub": {"path": "<DRIVE>\\02-Books\\EPUB书库\\桌游", "label": "EPUB书库·桌游（转换版）"},
+    "gassets": {"path": "<DRIVE>\\03-Assets\\G-跑团素材", "label": "G-跑团素材"},
+    "trpg1214": {
+      "path": "<DRIVE>\\03-Assets\\TRPG-1214",
+      "label": "TRPG-1214 开团工程",
+      "allow_top": [
+        "开团包01", "开团包02", "全场景版", "分层版", "母舰复核版-1215",
+        "匕首之心01", "匕首之心02", "DND长战役", "无法入眠·三圈水印",
+        "书库盘点01.csv", "书库盘点02.csv", "归档总览02.csv", "归档总览03.csv",
+        "归档成员02.csv", "归档成员03.csv", "续做清单03.md", "进度01.md", "分层制作要求.md"
+      ]
+    },
+    "highrisk-v21": {"path": "<DRIVE>\\03-Assets\\高危差事资料库-v2.1", "label": "高危差事资料库 v2.1"},
+    "highrisk-v2": {"path": "<DRIVE>\\03-Assets\\高危差事资料库-v2", "label": "高危差事资料库 v2"}
+  },
+  "entries": [
+    {"id": "trpg1214-open01", "group": "母舰 / 开团包", "title": "开团包 01 · 开团目录", "desc": "01 无法入眠 / 02 宇普西龙14号疑云 / 03 孙悟空 / 04 箭在弦上（主持台·玩家窗·整包）", "root": "trpg1214", "rel": "开团包01/开团目录.html", "system": "母舰/Mothership", "badge": "开团目录"},
+    {"id": "trpg1214-open02", "group": "母舰 / 开团包", "title": "开团包 02 · 开团目录", "desc": "05 一磅肉 / 06 焦灼先知的使徒 / 07 死寂行星 / 08 绞肉机 / 09 排水渠 / 10 神怒", "root": "trpg1214", "rel": "开团包02/开团目录.html", "system": "母舰/Mothership", "badge": "开团目录"},
+    {"id": "trpg1214-full", "group": "母舰 / 全场景", "title": "全场景版 · 开团目录", "desc": "01–09 主持台 + 玩家窗口 + 场景对照（含分区包与整包下载）", "root": "trpg1214", "rel": "全场景版/开团目录.html", "system": "母舰/Mothership", "badge": "开团目录"},
+    {"id": "trpg1214-layer", "group": "母舰 / 分层版", "title": "分层版 · 开团目录", "desc": "分层底图 / 前景 / 手卡组织版", "root": "trpg1214", "rel": "分层版/开团目录.html", "system": "母舰/Mothership", "badge": "开团目录"},
+    {"id": "trpg1214-mother", "group": "母舰 / 复核版", "title": "母舰复核版-1215 · 打开工坊", "desc": "02–10 监守台 / 前景索引 / 区域图 / 封面（复核版入口）", "root": "trpg1214", "rel": "母舰复核版-1215/打开工坊.html", "system": "母舰/Mothership", "badge": "主持台"},
+    {"id": "trpg1214-dh01", "group": "匕首之心", "title": "匕首之心 01 · 从这里开始", "desc": "01 黑木林信使 / 02 雾谷借声（主持台·地图台·带团稿）", "root": "trpg1214", "rel": "匕首之心01/从这里开始.html", "system": "匕首之心/Daggerheart", "badge": "主持台"},
+    {"id": "trpg1214-dh02", "group": "匕首之心", "title": "匕首之心 02 · 从这里开始", "desc": "03 西塔的最后一班 / 04 月河的逆流客（主持台·地图台·带团稿）", "root": "trpg1214", "rel": "匕首之心02/从这里开始.html", "system": "匕首之心/Daggerheart", "badge": "主持台"},
+    {"id": "trpg1214-dnd", "group": "DND 长战役", "title": "龙金之劫 · 战役索引", "desc": "01 患难之交 / 02 巨魔头骨巷 / 03 火球 / 04 龙金之季（战役索引与进度）", "root": "trpg1214", "rel": "DND长战役/战役索引.md", "system": "D&D/龙与地下城", "badge": "战役"},
+    {"id": "trpg1214-dnd-progress", "group": "DND 长战役", "title": "龙金之劫 · 进度", "desc": "战役制作/核对进度记录（Markdown）", "root": "trpg1214", "rel": "DND长战役/进度.md", "system": "D&D/龙与地下城", "badge": "战役"},
+    {"id": "trpg1214-sleep", "group": "其他开团入口", "title": "无法入眠 · 三圈水印", "desc": "玩家投屏入口（inSANe 同人模组）", "root": "trpg1214", "rel": "无法入眠·三圈水印/玩家/投屏.html", "system": "其他/未分类", "badge": "玩家窗"},
+    {"id": "highrisk-v21", "group": "资料库", "title": "高危差事资料库 v2.1", "desc": "私人承包、技术团队与探险史料库（离线 HTML 应用，可检索/掷骰/打印）", "root": "highrisk-v21", "rel": "index.html", "system": "通用/其他", "badge": "资料库"},
+    {"id": "highrisk-v2", "group": "资料库", "title": "高危差事资料库 v2", "desc": "上一版离线资料库（只读保留）", "root": "highrisk-v2", "rel": "index.html", "system": "通用/其他", "badge": "资料库"}
+  ]
+}

@@ -1,0 +1,1284 @@
+{
+ "time": "2026-12-20T13:14:07+08:00",
+ "service": "trpg-hub",
+ "version": "1.0.0",
+ "project_dir": "<WORKSPACE>\\agentworkplace3\\trpg-hub",
+ "host": "127.0.0.1",
+ "port": 8793,
+ "public_host": "trpg.example.com",
+ "process": {
+  "pid": 13548,
+  "addr": "127.0.0.1",
+  "port": 8793,
+  "cmd": "\"C:\\py\\pythonw.exe\" -X utf8 <WORKSPACE>\\agentworkplace3\\trpg-hub\\server\\app.py "
+ },
+ "config": {
+  "local_roots": {
+   "library_roots": [
+    {
+     "id": "ebook",
+     "label": "电子书·桌游（主库）",
+     "path": "<DRIVE>\\02-Books\\电子书\\桌游",
+     "exclude_top": [
+      "跑团素材_临时"
+     ]
+    },
+    {
+     "id": "epub",
+     "label": "EPUB书库·桌游（转换版）",
+     "path": "<DRIVE>\\02-Books\\EPUB书库\\桌游",
+     "exclude_top": []
+    },
+    {
+     "id": "gassets",
+     "label": "G-跑团素材",
+     "path": "<DRIVE>\\03-Assets\\G-跑团素材",
+     "exclude_top": [
+      "trpg-intel-archive"
+     ]
+    }
+   ],
+   "file_roots": {
+    "ebook": {
+     "path": "<DRIVE>\\02-Books\\电子书\\桌游",
+     "label": "电子书·桌游（主库）"
+    },
+    "epub": {
+     "path": "<DRIVE>\\02-Books\\EPUB书库\\桌游",
+     "label": "EPUB书库·桌游（转换版）"
+    },
+    "gassets": {
+     "path": "<DRIVE>\\03-Assets\\G-跑团素材",
+     "label": "G-跑团素材"
+    },
+    "trpg1214": {
+     "path": "<DRIVE>\\03-Assets\\TRPG-1214",
+     "label": "TRPG-1214 开团工程",
+     "allow_top": [
+      "开团包01",
+      "开团包02",
+      "全场景版",
+      "分层版",
+      "母舰复核版-1215",
+      "匕首之心01",
+      "匕首之心02",
+      "DND长战役",
+      "无法入眠·三圈水印",
+      "书库盘点01.csv",
+      "书库盘点02.csv",
+      "归档总览02.csv",
+      "归档总览03.csv",
+      "归档成员02.csv",
+      "归档成员03.csv",
+      "续做清单03.md",
+      "进度01.md",
+      "分层制作要求.md"
+     ]
+    },
+    "highrisk-v21": {
+     "path": "<DRIVE>\\03-Assets\\高危差事资料库-v2.1",
+     "label": "高危差事资料库 v2.1"
+    },
+    "highrisk-v2": {
+     "path": "<DRIVE>\\03-Assets\\高危差事资料库-v2",
+     "label": "高危差事资料库 v2"
+    }
+   },
+   "entries": [
+    {
+     "id": "trpg1214-open01",
+     "group": "母舰 / 开团包",
+     "title": "开团包 01 · 开团目录",
+     "desc": "01 无法入眠 / 02 宇普西龙14号疑云 / 03 孙悟空 / 04 箭在弦上（主持台·玩家窗·整包）",
+     "root": "trpg1214",
+     "rel": "开团包01/开团目录.html",
+     "system": "母舰/Mothership",
+     "badge": "开团目录"
+    },
+    {
+     "id": "trpg1214-open02",
+     "group": "母舰 / 开团包",
+     "title": "开团包 02 · 开团目录",
+     "desc": "05 一磅肉 / 06 焦灼先知的使徒 / 07 死寂行星 / 08 绞肉机 / 09 排水渠 / 10 神怒",
+     "root": "trpg1214",
+     "rel": "开团包02/开团目录.html",
+     "system": "母舰/Mothership",
+     "badge": "开团目录"
+    },
+    {
+     "id": "trpg1214-full",
+     "group": "母舰 / 全场景",
+     "title": "全场景版 · 开团目录",
+     "desc": "01–09 主持台 + 玩家窗口 + 场景对照（含分区包与整包下载）",
+     "root": "trpg1214",
+     "rel": "全场景版/开团目录.html",
+     "system": "母舰/Mothership",
+     "badge": "开团目录"
+    },
+    {
+     "id": "trpg1214-layer",
+     "group": "母舰 / 分层版",
+     "title": "分层版 · 开团目录",
+     "desc": "分层底图 / 前景 / 手卡组织版",
+     "root": "trpg1214",
+     "rel": "分层版/开团目录.html",
+     "system": "母舰/Mothership",
+     "badge": "开团目录"
+    },
+    {
+     "id": "trpg1214-mother",
+     "group": "母舰 / 复核版",
+     "title": "母舰复核版-1215 · 打开工坊",
+     "desc": "02–10 监守台 / 前景索引 / 区域图 / 封面（复核版入口）",
+     "root": "trpg1214",
+     "rel": "母舰复核版-1215/打开工坊.html",
+     "system": "母舰/Mothership",
+     "badge": "主持台"
+    },
+    {
+     "id": "trpg1214-dh01",
+     "group": "匕首之心",
+     "title": "匕首之心 01 · 从这里开始",
+     "desc": "01 黑木林信使 / 02 雾谷借声（主持台·地图台·带团稿）",
+     "root": "trpg1214",
+     "rel": "匕首之心01/从这里开始.html",
+     "system": "匕首之心/Daggerheart",
+     "badge": "主持台"
+    },
+    {
+     "id": "trpg1214-dh02",
+     "group": "匕首之心",
+     "title": "匕首之心 02 · 从这里开始",
+     "desc": "03 西塔的最后一班 / 04 月河的逆流客（主持台·地图台·带团稿）",
+     "root": "trpg1214",
+     "rel": "匕首之心02/从这里开始.html",
+     "system": "匕首之心/Daggerheart",
+     "badge": "主持台"
+    },
+    {
+     "id": "trpg1214-dnd",
+     "group": "DND 长战役",
+     "title": "龙金之劫 · 战役索引",
+     "desc": "01 患难之交 / 02 巨魔头骨巷 / 03 火球 / 04 龙金之季（战役索引与进度）",
+     "root": "trpg1214",
+     "rel": "DND长战役/战役索引.md",
+     "system": "D&D/龙与地下城",
+     "badge": "战役"
+    },
+    {
+     "id": "trpg1214-dnd-progress",
+     "group": "DND 长战役",
+     "title": "龙金之劫 · 进度",
+     "desc": "战役制作/核对进度记录（Markdown）",
+     "root": "trpg1214",
+     "rel": "DND长战役/进度.md",
+     "system": "D&D/龙与地下城",
+     "badge": "战役"
+    },
+    {
+     "id": "trpg1214-sleep",
+     "group": "其他开团入口",
+     "title": "无法入眠 · 三圈水印",
+     "desc": "玩家投屏入口（inSANe 同人模组）",
+     "root": "trpg1214",
+     "rel": "无法入眠·三圈水印/玩家/投屏.html",
+     "system": "其他/未分类",
+     "badge": "玩家窗"
+    },
+    {
+     "id": "highrisk-v21",
+     "group": "资料库",
+     "title": "高危差事资料库 v2.1",
+     "desc": "私人承包、技术团队与探险史料库（离线 HTML 应用，可检索/掷骰/打印）",
+     "root": "highrisk-v21",
+     "rel": "index.html",
+     "system": "通用/其他",
+     "badge": "资料库"
+    },
+    {
+     "id": "highrisk-v2",
+     "group": "资料库",
+     "title": "高危差事资料库 v2",
+     "desc": "上一版离线资料库（只读保留）",
+     "root": "highrisk-v2",
+     "rel": "index.html",
+     "system": "通用/其他",
+     "badge": "资料库"
+    }
+   ]
+  },
+  "sources_enabled": [
+   "cnmods",
+   "dicecho",
+   "drivethrurpg",
+   "dmsguild",
+   "storytellersvault",
+   "itch-tabletop",
+   "itch-ttrpg",
+   "itch-osr",
+   "enworld",
+   "geeknative",
+   "rascal",
+   "dicebreaker",
+   "icv2",
+   "humble",
+   "boh",
+   "github-trpg",
+   "github-tabletop-rpg"
+  ],
+  "sources_disabled": [
+   {
+    "id": "kickstarter",
+    "blocked": "Cloudflare 403（直连/代理均被拦截，自动抓取不可用；仅保留导航入口）"
+   }
+  ],
+  "intel_archive_dir": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive"
+ },
+ "local_index": {
+  "path": "<WORKSPACE>\\agentworkplace3\\trpg-hub\\data\\local_index.json",
+  "bytes": 1564553,
+  "generated_at": "2026-12-20T13:09:13+08:00",
+  "elapsed_sec": 8.26,
+  "stats": {
+   "items": 2064,
+   "bytes": 22533749852,
+   "by_source": {
+    "电子书·桌游（主库）": {
+     "count": 1685,
+     "bytes": 16452384528
+    },
+    "EPUB书库·桌游（转换版）": {
+     "count": 312,
+     "bytes": 5206465697
+    },
+    "G-跑团素材": {
+     "count": 67,
+     "bytes": 874899627
+    }
+   },
+   "by_system": {
+    "其他/未分类": 928,
+    "匕首之心/Daggerheart": 310,
+    "赛博朋克RED": 309,
+    "D&D/龙与地下城": 121,
+    "三界宙/Cosmere": 121,
+    "母舰/Mothership": 110,
+    "World of Darkness/黑暗世界": 60,
+    "Delta Green/绿色三角洲": 44,
+    "COC/克苏鲁的呼唤": 19,
+    "万智牌": 17,
+    "五轮传奇/L5R": 12,
+    "光环/Halo": 4,
+    "通用/其他规则": 4,
+    "星球大战/Star Wars": 3,
+    "Pathfinder/开拓者": 2
+   },
+   "by_type": {
+    "地图/图片": 681,
+    "规则书/核心": 639,
+    "其他/未分类": 262,
+    "模组/冒险": 203,
+    "人物卡/表单": 161,
+    "合集/归档": 47,
+    "素材/工具": 31,
+    "视频": 19,
+    "压缩包/未分类": 6,
+    "文档/其他": 6,
+    "工具/程序": 5,
+    "设定集/世界观": 2,
+    "音频": 2
+   },
+   "by_lang": {
+    "英文": 1278,
+    "中文": 764,
+    "日文": 22
+   },
+   "by_ext": {
+    "html": 420,
+    "epub": 358,
+    "pdf": 286,
+    "jpg": 278,
+    "webp": 268,
+    "htm": 108,
+    "png": 107,
+    "xlsx": 68,
+    "js": 31,
+    "zip": 31,
+    "mp4": 19,
+    "未分类": 15,
+    "gif": 14,
+    "rar": 12,
+    "json": 5,
+    "7z": 4,
+    "docx": 4,
+    "exe": 4,
+    "psd": 4,
+    "chm": 3,
+    "css": 3,
+    "ttf": 3,
+    "bmp": 2,
+    "avif": 1,
+    "azw3": 1,
+    "dotx": 1,
+    "download": 1,
+    "hhc": 1,
+    "hhk": 1,
+    "jpeg": 1,
+    "m4a": 1,
+    "md": 1,
+    "mobi": 1,
+    "mp3": 1,
+    "msix": 1,
+    "ob2": 1,
+    "otf": 1,
+    "pptx": 1,
+    "torrent": 1,
+    "txt": 1
+   },
+   "by_top": {
+    "跑团资料": 876,
+    "跑团素材": 714,
+    "未分类": 214,
+    "跑团合辑": 106,
+    "齿轮之塔的探空士": 26,
+    "Dark Sun（浩劫残阳）": 17,
+    "Magic the Gathering（万智牌）": 17,
+    "Legend of the Five Rings（五轮传奇）": 12,
+    "暗精灵战术地图": 12,
+    "World of Darkness（黑暗世界）": 10,
+    "Eberron": 8,
+    "Endless Quest（无尽任务）": 8,
+    "绿色三角洲": 7,
+    "暗精灵怪物token": 6,
+    "暗精灵怪物立绘": 6,
+    "暗精灵战术地图_灰暗插画": 6,
+    "龙与地下城（Dungeons & Dragons）": 6,
+    "光环（Halo）": 4,
+    "星球大战（Star Wars Legends）": 3,
+    "Greyhawk（灰鹰）": 2,
+    "Pathfinder Tales": 2,
+    "Spelljammer（魔法船）": 2
+   },
+   "entries": 28,
+   "lantern_units": 44,
+   "notes": 22
+  },
+  "lantern": {
+   "ok": true,
+   "port": 57250,
+   "count": 44,
+   "checked_at": "2026-12-20T13:09:09+08:00"
+  }
+ },
+ "intel": {
+  "db": "<WORKSPACE>\\agentworkplace3\\trpg-hub\\data\\intel.db",
+  "total": 397,
+  "free": 171,
+  "by_source": [
+   {
+    "source": "enworld",
+    "c": 40,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "itch-ttrpg",
+    "c": 34,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "dicebreaker",
+    "c": 30,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "github-tabletop-rpg",
+    "c": 30,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "github-trpg",
+    "c": 30,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "icv2",
+    "c": 30,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "itch-osr",
+    "c": 29,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "dmsguild",
+    "c": 25,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "drivethrurpg",
+    "c": 25,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "storytellersvault",
+    "c": 25,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "cnmods",
+    "c": 24,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "dicecho",
+    "c": 23,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "rascal",
+    "c": 15,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "itch-tabletop",
+    "c": 11,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "geeknative",
+    "c": 10,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "boh",
+    "c": 9,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   },
+   {
+    "source": "humble",
+    "c": 7,
+    "f": "2026-12-20T13:13:21+08:00",
+    "l": "2026-12-20T13:13:21+08:00"
+   }
+  ],
+  "sources": [
+   {
+    "id": "cnmods",
+    "name": "魔都TRPG · 最新模组",
+    "category": "中文模组",
+    "lang": "zh",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 24,
+    "new_count": 24,
+    "total_seen": 24,
+    "parsed_count": 24,
+    "ms": 1624,
+    "blocked": "",
+    "kind": "cnmods_api",
+    "home": "https://www.cnmods.net/"
+   },
+   {
+    "id": "dicecho",
+    "name": "骰声回响 Dicecho · 最新/热门",
+    "category": "中文模组",
+    "lang": "zh",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 23,
+    "new_count": 23,
+    "total_seen": 23,
+    "parsed_count": 23,
+    "ms": 1142,
+    "blocked": "",
+    "kind": "dicecho_html",
+    "home": "https://www.dicecho.com/zh"
+   },
+   {
+    "id": "kickstarter",
+    "name": "Kickstarter · Tabletop Games",
+    "category": "众筹",
+    "lang": "en",
+    "enabled": 0,
+    "ok": null,
+    "http_status": null,
+    "fetched_at": null,
+    "last_success": null,
+    "last_error": null,
+    "item_count": 0,
+    "new_count": 0,
+    "total_seen": 0,
+    "parsed_count": 0,
+    "ms": 0,
+    "blocked": "Cloudflare 403（直连/代理均被拦截，自动抓取不可用；仅保留导航入口）",
+    "kind": "none",
+    "home": "https://www.kickstarter.com/discover/categories/tabletop%20games"
+   },
+   {
+    "id": "github-tabletop-rpg",
+    "name": "GitHub · topic:tabletop-rpg 最近更新",
+    "category": "开源素材/工具",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 30,
+    "new_count": 30,
+    "total_seen": 30,
+    "parsed_count": 30,
+    "ms": 10520,
+    "blocked": "",
+    "kind": "github_search",
+    "home": "https://github.com/topics/tabletop-rpg"
+   },
+   {
+    "id": "github-trpg",
+    "name": "GitHub · topic:trpg 最近更新",
+    "category": "开源素材/工具",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 30,
+    "new_count": 30,
+    "total_seen": 30,
+    "parsed_count": 30,
+    "ms": 12022,
+    "blocked": "",
+    "kind": "github_search",
+    "home": "https://github.com/topics/trpg"
+   },
+   {
+    "id": "boh",
+    "name": "Bundle of Holding · 当前包",
+    "category": "捆绑包/折扣",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 9,
+    "new_count": 9,
+    "total_seen": 9,
+    "parsed_count": 9,
+    "ms": 7070,
+    "blocked": "",
+    "kind": "boh_html",
+    "home": "https://bundleofholding.com/"
+   },
+   {
+    "id": "humble",
+    "name": "Humble Bundle · Books 桌游/RPG 相关",
+    "category": "捆绑包/折扣",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 7,
+    "new_count": 7,
+    "total_seen": 7,
+    "parsed_count": 7,
+    "ms": 3986,
+    "blocked": "",
+    "kind": "humble_books",
+    "home": "https://www.humblebundle.com/books"
+   },
+   {
+    "id": "dmsguild",
+    "name": "DMs Guild · 新品 RSS",
+    "category": "新品上架",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 25,
+    "new_count": 25,
+    "total_seen": 25,
+    "parsed_count": 25,
+    "ms": 2757,
+    "blocked": "",
+    "kind": "dtrpg_rss",
+    "home": "https://www.dmsguild.com/"
+   },
+   {
+    "id": "drivethrurpg",
+    "name": "DriveThruRPG · 新品 RSS",
+    "category": "新品上架",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 25,
+    "new_count": 25,
+    "total_seen": 25,
+    "parsed_count": 25,
+    "ms": 1240,
+    "blocked": "",
+    "kind": "dtrpg_rss",
+    "home": "https://www.drivethrurpg.com/"
+   },
+   {
+    "id": "storytellersvault",
+    "name": "Storytellers Vault · 新品 RSS",
+    "category": "新品上架",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 25,
+    "new_count": 25,
+    "total_seen": 25,
+    "parsed_count": 25,
+    "ms": 3160,
+    "blocked": "",
+    "kind": "dtrpg_rss",
+    "home": "https://www.storytellersvault.com/"
+   },
+   {
+    "id": "itch-osr",
+    "name": "itch.io · OSR 最新",
+    "category": "独立/免费",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 36,
+    "new_count": 29,
+    "total_seen": 29,
+    "parsed_count": 36,
+    "ms": 5160,
+    "blocked": "",
+    "kind": "itch_xml",
+    "home": "https://itch.io/games/tag-osr"
+   },
+   {
+    "id": "itch-tabletop",
+    "name": "itch.io · 桌游/Tabletop 最新",
+    "category": "独立/免费",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 11,
+    "new_count": 11,
+    "total_seen": 11,
+    "parsed_count": 11,
+    "ms": 2547,
+    "blocked": "",
+    "kind": "itch_xml",
+    "home": "https://itch.io/games/tag-tabletop"
+   },
+   {
+    "id": "itch-ttrpg",
+    "name": "itch.io · Tabletop RPG 最新",
+    "category": "独立/免费",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 36,
+    "new_count": 34,
+    "total_seen": 34,
+    "parsed_count": 36,
+    "ms": 1920,
+    "blocked": "",
+    "kind": "itch_xml",
+    "home": "https://itch.io/games/tag-tabletop-rpg"
+   },
+   {
+    "id": "dicebreaker",
+    "name": "Dicebreaker · RSS",
+    "category": "行业新闻",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 30,
+    "new_count": 30,
+    "total_seen": 30,
+    "parsed_count": 30,
+    "ms": 978,
+    "blocked": "",
+    "kind": "rss",
+    "home": "https://www.dicebreaker.com/"
+   },
+   {
+    "id": "enworld",
+    "name": "EN World · 新闻 RSS",
+    "category": "行业新闻",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 40,
+    "new_count": 40,
+    "total_seen": 40,
+    "parsed_count": 40,
+    "ms": 12926,
+    "blocked": "",
+    "kind": "rss",
+    "home": "https://www.enworld.org/"
+   },
+   {
+    "id": "geeknative",
+    "name": "Geek Native · RSS",
+    "category": "行业新闻",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 10,
+    "new_count": 10,
+    "total_seen": 10,
+    "parsed_count": 10,
+    "ms": 2129,
+    "blocked": "",
+    "kind": "rss",
+    "home": "https://www.geeknative.com/"
+   },
+   {
+    "id": "icv2",
+    "name": "ICv2 · RSS",
+    "category": "行业新闻",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 30,
+    "new_count": 30,
+    "total_seen": 30,
+    "parsed_count": 30,
+    "ms": 1982,
+    "blocked": "",
+    "kind": "rss",
+    "home": "https://icv2.com/"
+   },
+   {
+    "id": "rascal",
+    "name": "Rascal News · RSS",
+    "category": "行业新闻",
+    "lang": "en",
+    "enabled": 1,
+    "ok": 1,
+    "http_status": 200,
+    "fetched_at": "2026-12-20T13:13:21+08:00",
+    "last_success": "2026-12-20T13:13:21+08:00",
+    "last_error": "",
+    "item_count": 15,
+    "new_count": 15,
+    "total_seen": 15,
+    "parsed_count": 15,
+    "ms": 5223,
+    "blocked": "",
+    "kind": "rss",
+    "home": "https://rascal.news/"
+   }
+  ],
+  "last_crawl": {
+   "ok": true,
+   "started_at": "2026-12-20T13:13:21+08:00",
+   "finished_at": "2026-12-20T13:13:38+08:00",
+   "today": "2026-12-20",
+   "due": [
+    "cnmods",
+    "dicecho",
+    "drivethrurpg",
+    "dmsguild",
+    "storytellersvault",
+    "itch-tabletop",
+    "itch-ttrpg",
+    "itch-osr",
+    "enworld",
+    "geeknative",
+    "rascal",
+    "dicebreaker",
+    "icv2",
+    "humble",
+    "boh",
+    "github-trpg",
+    "github-tabletop-rpg"
+   ],
+   "sources": [
+    {
+     "id": "cnmods",
+     "name": "魔都TRPG · 最新模组",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 24,
+     "new": 24,
+     "updated": 0,
+     "ms": 1624,
+     "error": ""
+    },
+    {
+     "id": "dicecho",
+     "name": "骰声回响 Dicecho · 最新/热门",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 23,
+     "new": 23,
+     "updated": 0,
+     "ms": 1142,
+     "error": ""
+    },
+    {
+     "id": "drivethrurpg",
+     "name": "DriveThruRPG · 新品 RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 25,
+     "new": 25,
+     "updated": 0,
+     "ms": 1240,
+     "error": ""
+    },
+    {
+     "id": "dmsguild",
+     "name": "DMs Guild · 新品 RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 25,
+     "new": 25,
+     "updated": 0,
+     "ms": 2757,
+     "error": ""
+    },
+    {
+     "id": "storytellersvault",
+     "name": "Storytellers Vault · 新品 RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 25,
+     "new": 25,
+     "updated": 0,
+     "ms": 3160,
+     "error": ""
+    },
+    {
+     "id": "itch-tabletop",
+     "name": "itch.io · 桌游/Tabletop 最新",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 11,
+     "new": 11,
+     "updated": 0,
+     "ms": 2547,
+     "error": ""
+    },
+    {
+     "id": "itch-ttrpg",
+     "name": "itch.io · Tabletop RPG 最新",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 36,
+     "new": 34,
+     "updated": 2,
+     "ms": 1920,
+     "error": ""
+    },
+    {
+     "id": "itch-osr",
+     "name": "itch.io · OSR 最新",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 36,
+     "new": 29,
+     "updated": 7,
+     "ms": 5160,
+     "error": ""
+    },
+    {
+     "id": "enworld",
+     "name": "EN World · 新闻 RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 40,
+     "new": 40,
+     "updated": 0,
+     "ms": 12926,
+     "error": ""
+    },
+    {
+     "id": "geeknative",
+     "name": "Geek Native · RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 10,
+     "new": 10,
+     "updated": 0,
+     "ms": 2129,
+     "error": ""
+    },
+    {
+     "id": "rascal",
+     "name": "Rascal News · RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 15,
+     "new": 15,
+     "updated": 0,
+     "ms": 5223,
+     "error": ""
+    },
+    {
+     "id": "dicebreaker",
+     "name": "Dicebreaker · RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 30,
+     "new": 30,
+     "updated": 0,
+     "ms": 978,
+     "error": ""
+    },
+    {
+     "id": "icv2",
+     "name": "ICv2 · RSS",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 30,
+     "new": 30,
+     "updated": 0,
+     "ms": 1982,
+     "error": ""
+    },
+    {
+     "id": "humble",
+     "name": "Humble Bundle · Books 桌游/RPG 相关",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 7,
+     "new": 7,
+     "updated": 0,
+     "ms": 3986,
+     "error": ""
+    },
+    {
+     "id": "boh",
+     "name": "Bundle of Holding · 当前包",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 9,
+     "new": 9,
+     "updated": 0,
+     "ms": 7070,
+     "error": ""
+    },
+    {
+     "id": "github-trpg",
+     "name": "GitHub · topic:trpg 最近更新",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 30,
+     "new": 30,
+     "updated": 0,
+     "ms": 12022,
+     "error": ""
+    },
+    {
+     "id": "github-tabletop-rpg",
+     "name": "GitHub · topic:tabletop-rpg 最近更新",
+     "ok": true,
+     "http_status": 200,
+     "parsed": 30,
+     "new": 30,
+     "updated": 0,
+     "ms": 10520,
+     "error": ""
+    }
+   ],
+   "new": 397,
+   "updated": 9,
+   "parsed": 406,
+   "errors": 0,
+   "archive": null,
+   "forced": false
+  },
+  "archive_log": [
+   {
+    "date": "2026-12-20",
+    "items": 397,
+    "new_items": 397,
+    "path": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive\\2026-12-20",
+    "updated_at": "2026-12-20T13:13:38+08:00"
+   }
+  ],
+  "archive_dir_listing": [
+   {
+    "path": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive\\2026-12-20\\digest.md",
+    "bytes": 103301,
+    "mtime": "2026-12-20T13:13:38+08:00"
+   },
+   {
+    "path": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive\\2026-12-20\\items.json",
+    "bytes": 405040,
+    "mtime": "2026-12-20T13:13:38+08:00"
+   },
+   {
+    "path": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive\\2026-12-20\\meta.json",
+    "bytes": 7067,
+    "mtime": "2026-12-20T13:13:38+08:00"
+   },
+   {
+    "path": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive\\index.json",
+    "bytes": 799,
+    "mtime": "2026-12-20T13:13:38+08:00"
+   },
+   {
+    "path": "<DRIVE>\\03-Assets\\G-跑团素材\\trpg-intel-archive\\latest.json",
+    "bytes": 405040,
+    "mtime": "2026-12-20T13:13:38+08:00"
+   }
+  ]
+ },
+ "links": {
+  "total": 48,
+  "ok": 40,
+  "failed": [
+   {
+    "name": "DriveThruRPG",
+    "url": "https://www.drivethrurpg.com/",
+    "status": 403,
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Dungeon Masters Guild",
+    "url": "https://www.dmsguild.com/",
+    "status": 403,
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Storytellers Vault",
+    "url": "https://www.storytellersvault.com/",
+    "status": 403,
+    "error": "HTTP 403"
+   },
+   {
+    "name": "BOOTH",
+    "url": "https://booth.pm/",
+    "status": 403,
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Kickstarter · Tabletop Games",
+    "url": "https://www.kickstarter.com/discover/categories/tabletop%20games",
+    "status": 403,
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Archives of Nethys · PF2e",
+    "url": "https://2e.aonprd.com/",
+    "status": 0,
+    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:101"
+   },
+   {
+    "name": "Basic Fantasy RPG",
+    "url": "https://www.basicfantasy.org/",
+    "status": 403,
+    "error": "HTTP 403"
+   },
+   {
+    "name": "RPGGeek",
+    "url": "https://rpggeek.com/",
+    "status": 403,
+    "error": "HTTP 403"
+   }
+  ],
+  "checked_at": "2026-12-20T13:06:10+08:00"
+ },
+ "http_probes": {
+  "home": {
+   "status": 200,
+   "ct": "text/html; charset=utf-8",
+   "bytes": 5866,
+   "ms": 6.0
+  },
+  "intel_page": {
+   "status": 200,
+   "ct": "text/html; charset=utf-8",
+   "bytes": 4677,
+   "ms": 2.5
+  },
+  "links_page": {
+   "status": 200,
+   "ct": "text/html; charset=utf-8",
+   "bytes": 2710,
+   "ms": 2.0
+  },
+  "sources_page": {
+   "status": 200,
+   "ct": "text/html; charset=utf-8",
+   "bytes": 3579,
+   "ms": 24.3
+  },
+  "health": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 595,
+   "ms": 21.1
+  },
+  "stats": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 6049,
+   "ms": 79.8
+  },
+  "local": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 4416,
+   "ms": 22.5
+  },
+  "entries": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 25722,
+   "ms": 2.5
+  },
+  "links_api": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 17001,
+   "ms": 1.5
+  },
+  "intel": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 9851,
+   "ms": 110.6
+  },
+  "intel_sources": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 14294,
+   "ms": 28.1
+  },
+  "intel_archive": {
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "bytes": 895,
+   "ms": 29.9
+  },
+  "file_entry": {
+   "status": 200,
+   "ct": "text/html",
+   "bytes": 1977,
+   "ms": 26.4
+  },
+  "file_forbidden_work": {
+   "status": 403,
+   "error": "HTTP 403",
+   "ms": 2.0
+  }
+ },
+ "tests_e2e": {
+  "total": 51,
+  "passed": 51,
+  "failed": 0,
+  "time": "2026-12-20 13:14:06"
+ },
+ "s4_eval": {
+  "holdout_system_accuracy": 1.0,
+  "holdout_type_accuracy": 1.0,
+  "negative_all_pass": true,
+  "performance": {
+   "http": {
+    "api_local_q": {
+     "avg_ms": 11.23,
+     "p95_ms": 18.54,
+     "n": 12
+    },
+    "api_local_all": {
+     "avg_ms": 15.75,
+     "p95_ms": 21.15,
+     "n": 12
+    },
+    "api_intel_100": {
+     "avg_ms": 45.72,
+     "p95_ms": 99.54,
+     "n": 12
+    },
+    "api_intel_filtered": {
+     "avg_ms": 41.35,
+     "p95_ms": 86.6,
+     "n": 12
+    },
+    "api_health": {
+     "avg_ms": 34.54,
+     "p95_ms": 87.06,
+     "n": 12
+    }
+   },
+   "scan_local_sec_from_index": 8.26,
+   "local_index_kb": 1527.9
+  }
+ },
+ "gateway_subdomain": null,
+ "readme": "<WORKSPACE>\\agentworkplace3\\trpg-hub\\README.md"
+}

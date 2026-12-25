@@ -1,0 +1,828 @@
+{
+  "categories": [
+    {
+      "id": "mod",
+      "name": "模组平台 / 社区",
+      "desc": "中文 TRPG 模组投稿、评测与社区"
+    },
+    {
+      "id": "store",
+      "name": "商店 / 新品",
+      "desc": "规则书、模组、独立 TRPG 付费与免费发布"
+    },
+    {
+      "id": "bundle",
+      "name": "捆绑包 / 折扣",
+      "desc": "限时图书/规则书/模组包"
+    },
+    {
+      "id": "srd",
+      "name": "开放规则 / SRD",
+      "desc": "可合法免费使用的规则参考文档"
+    },
+    {
+      "id": "tool",
+      "name": "开源工具 / 素材",
+      "desc": "虚拟桌面、地图生成、Token、开源项目"
+    },
+    {
+      "id": "media",
+      "name": "行业媒体 / 情报",
+      "desc": "新闻、评测、众筹与产业动态"
+    },
+    {
+      "id": "cn_tool",
+      "name": "中文跑团平台 / 视频",
+      "desc": "国内可直连的跑团平台与模组资讯视频"
+    }
+  ],
+  "links": [
+    {
+      "id": "dicecho",
+      "name": "骰声回响 Dicecho",
+      "url": "https://www.dicecho.com/zh",
+      "category": "mod",
+      "lang": "zh",
+      "desc": "TRPG 模组收录、评分、合集与最新投稿；已接入情报流自动抓取。",
+      "tags": [
+        "模组库",
+        "评分"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "cnmods",
+      "name": "魔都TRPG",
+      "url": "https://www.cnmods.net/",
+      "category": "mod",
+      "lang": "zh",
+      "desc": "中文 COC/COC7th 为主的模组共享站，含 DND/PF 等；已接入情报流自动抓取。",
+      "tags": [
+        "模组库",
+        "下载"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "cnmods-wiki",
+      "name": "魔都Wiki",
+      "url": "https://wiki.cnmods.org/",
+      "category": "mod",
+      "lang": "zh",
+      "desc": "魔都作者专栏、模组推荐单、建卡导引、模组工具合集；站点自述月末可能因流量不可用。",
+      "tags": [
+        "Wiki",
+        "推荐单"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "trow",
+      "name": "纯美苹果园 TROW",
+      "url": "https://www.goddessfantasy.net/bbs/",
+      "category": "mod",
+      "lang": "zh",
+      "desc": "最大中文跑团论坛：招募区、译文区、规则区、工具区。",
+      "tags": [
+        "论坛",
+        "译文"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "maoye",
+      "name": "猫爷TRPG",
+      "url": "https://maoyetrpg.com/",
+      "category": "mod",
+      "lang": "zh",
+      "desc": "中文 TRPG 相关站点（来自 B 站跑团入坑指南推荐）。",
+      "tags": [
+        "中文站"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "hktrpg",
+      "name": "TRPG 百科",
+      "url": "https://www.hktrpg.com/",
+      "category": "mod",
+      "lang": "zh-Hant",
+      "desc": "TRPG 规则与资料百科。",
+      "tags": [
+        "百科"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "drivethrurpg",
+      "name": "DriveThruRPG",
+      "url": "https://www.drivethrurpg.com/",
+      "category": "store",
+      "lang": "en",
+      "desc": "全球最大电子版 TRPG 商店；首页对自动探测返回 403，但 rss.php 新品源可抓。",
+      "tags": [
+        "商店",
+        "PDF"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "dmsguild",
+      "name": "Dungeon Masters Guild",
+      "url": "https://www.dmsguild.com/",
+      "category": "store",
+      "lang": "en",
+      "desc": "D&D / 被遗忘的国度社区创作者市场；rss.php 新品源可抓。",
+      "tags": [
+        "商店",
+        "D&D"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "storytellersvault",
+      "name": "Storytellers Vault",
+      "url": "https://www.storytellersvault.com/",
+      "category": "store",
+      "lang": "en",
+      "desc": "World of Darkness / 黑暗世界社区创作者市场；rss.php 可抓。",
+      "tags": [
+        "商店",
+        "WoD"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "itch-ttrpg",
+      "name": "itch.io · Tabletop RPG",
+      "url": "https://itch.io/games/tag-tabletop-rpg",
+      "category": "store",
+      "lang": "en",
+      "desc": "独立 TRPG 与免费/试玩/实验性作品；最新 XML 已接入情报流（需代理）。",
+      "tags": [
+        "独立",
+        "免费"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "paizo",
+      "name": "Paizo",
+      "url": "https://paizo.com/",
+      "category": "store",
+      "lang": "en",
+      "desc": "Pathfinder / Starfinder 官方商店与免费规则资源。",
+      "tags": [
+        "Pathfinder"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "booth",
+      "name": "BOOTH",
+      "url": "https://booth.pm/",
+      "category": "store",
+      "lang": "ja",
+      "desc": "日本创作者市集：日系 TRPG 模组、同人规则与素材（B 站 COC 模组站推荐提及）。",
+      "tags": [
+        "日系",
+        "同人"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "humble-books",
+      "name": "Humble Bundle · Books",
+      "url": "https://www.humblebundle.com/books",
+      "category": "bundle",
+      "lang": "en",
+      "desc": "限时图书/规则书/RPG 捆绑包；已接入情报流自动抓取。",
+      "tags": [
+        "捆绑包"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "boh",
+      "name": "Bundle of Holding",
+      "url": "https://bundleofholding.com/",
+      "category": "bundle",
+      "lang": "en",
+      "desc": "经典 TRPG 规则书/模组限时包；已接入情报流自动抓取。",
+      "tags": [
+        "捆绑包"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "kickstarter",
+      "name": "Kickstarter · Tabletop Games",
+      "url": "https://www.kickstarter.com/discover/categories/tabletop%20games",
+      "category": "bundle",
+      "lang": "en",
+      "desc": "桌游/TRPG 众筹。Cloudflare 拦截自动抓取（直连/代理均 403），仅作导航入口。",
+      "tags": [
+        "众筹"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "open5e",
+      "name": "Open5e",
+      "url": "https://open5e.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "D&D 5e SRD 开放 API 与文档浏览器。",
+      "tags": [
+        "5e",
+        "API"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "5esrd",
+      "name": "5eSRD",
+      "url": "https://5esrd.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "D&D 5e SRD 在线参考。",
+      "tags": [
+        "5e"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "d20srd",
+      "name": "d20 SRD",
+      "url": "https://www.d20srd.org/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "d20 / 3.5e SRD 在线参考。",
+      "tags": [
+        "3.5e"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "daggerheart",
+      "name": "Daggerheart 官方",
+      "url": "https://www.daggerheart.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "Darrington Press 的 Daggerheart 官方规则与资源页。",
+      "tags": [
+        "匕首之心"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "aonprd2",
+      "name": "Archives of Nethys · PF2e",
+      "url": "https://2e.aonprd.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "Pathfinder 2e 官方授权 SRD。",
+      "tags": [
+        "Pathfinder 2e"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 0,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:101"
+    },
+    {
+      "id": "aonprd1",
+      "name": "Archives of Nethys · PF1e",
+      "url": "https://www.aonprd.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "Pathfinder 1e 官方授权 SRD。",
+      "tags": [
+        "Pathfinder 1e"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "basicfantasy",
+      "name": "Basic Fantasy RPG",
+      "url": "https://www.basicfantasy.org/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "免费/开源的老派 D&D 风格规则与大量免费模组。",
+      "tags": [
+        "OSR",
+        "免费"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "ironsworn",
+      "name": "Ironsworn",
+      "url": "https://www.ironswornrpg.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "免费单人/合作/主持人模式黑暗奇幻 TRPG。",
+      "tags": [
+        "单人",
+        "免费"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "chaosium",
+      "name": "Chaosium",
+      "url": "https://www.chaosium.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "Call of Cthulhu / RuneQuest 官方站点与免费快速入门。",
+      "tags": [
+        "COC"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "deltagreen",
+      "name": "Delta Green",
+      "url": "https://www.delta-green.com/",
+      "category": "srd",
+      "lang": "en",
+      "desc": "Delta Green 官方站点（绿色三角洲）。",
+      "tags": [
+        "Delta Green"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "github-trpg",
+      "name": "GitHub · topic:trpg",
+      "url": "https://github.com/topics/trpg",
+      "category": "tool",
+      "lang": "en",
+      "desc": "GitHub TRPG 开源项目聚合；最近更新已接入情报流。",
+      "tags": [
+        "开源"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "github-tabletop-rpg",
+      "name": "GitHub · topic:tabletop-rpg",
+      "url": "https://github.com/topics/tabletop-rpg",
+      "category": "tool",
+      "lang": "en",
+      "desc": "GitHub 桌面 RPG 开源项目聚合；最近更新已接入情报流。",
+      "tags": [
+        "开源"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "github-map-generator",
+      "name": "Azgaar Fantasy Map Generator",
+      "url": "https://azgaar.github.io/Fantasy-Map-Generator/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "开源浏览器奇幻地图生成器（SVG，可导出）。",
+      "tags": [
+        "地图",
+        "开源"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "watabou-city",
+      "name": "Watabou 中世纪城市生成器",
+      "url": "https://watabou.github.io/city-generator/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "程序化中世纪城市地图生成器。",
+      "tags": [
+        "地图",
+        "生成器"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "watabou-dungeon",
+      "name": "Watabou One Page Dungeon",
+      "url": "https://watabou.itch.io/one-page-dungeon",
+      "category": "tool",
+      "lang": "en",
+      "desc": "单页地城生成器（itch.io）。",
+      "tags": [
+        "地城",
+        "生成器"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "donjon",
+      "name": "donjon 随机生成器合集",
+      "url": "https://donjon.bin.sh/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "地城、世界、城镇、名称、宝物等随机生成器。",
+      "tags": [
+        "生成器"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "tokenstamp",
+      "name": "Token Stamp",
+      "url": "https://rolladvantage.com/tokenstamp/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "把角色图裁成圆形/方形 VTT Token。",
+      "tags": [
+        "Token"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "opengameart",
+      "name": "OpenGameArt",
+      "url": "https://opengameart.org/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "开放许可的游戏美术/音乐素材库。",
+      "tags": [
+        "素材",
+        "开源"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "kenney",
+      "name": "Kenney Assets",
+      "url": "https://kenney.nl/assets",
+      "category": "tool",
+      "lang": "en",
+      "desc": "CC0 游戏美术与 UI 素材包。",
+      "tags": [
+        "素材",
+        "CC0"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "foundryvtt",
+      "name": "Foundry Virtual Tabletop",
+      "url": "https://foundryvtt.com/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "自托管虚拟桌面（付费授权，社区模块生态丰富）。",
+      "tags": [
+        "VTT"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "roll20",
+      "name": "Roll20",
+      "url": "https://roll20.net/",
+      "category": "tool",
+      "lang": "zh",
+      "desc": "在线虚拟桌面，支持中文界面。",
+      "tags": [
+        "VTT"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "owlbear",
+      "name": "Owlbear Rodeo",
+      "url": "https://www.owlbear.rodeo/",
+      "category": "tool",
+      "lang": "en",
+      "desc": "轻量浏览器 VTT，快速开团用地图/Token。",
+      "tags": [
+        "VTT"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "enworld",
+      "name": "EN World",
+      "url": "https://www.enworld.org/",
+      "category": "media",
+      "lang": "en",
+      "desc": "D&D / 桌面 RPG 新闻与评论；RSS 已接入情报流。",
+      "tags": [
+        "新闻"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "rascal",
+      "name": "Rascal News",
+      "url": "https://rascal.news/",
+      "category": "media",
+      "lang": "en",
+      "desc": "独立桌游/TRPG 调查与新闻；RSS 已接入。",
+      "tags": [
+        "新闻"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "geeknative",
+      "name": "Geek Native",
+      "url": "https://www.geeknative.com/",
+      "category": "media",
+      "lang": "en",
+      "desc": "TRPG 新闻、众筹与评测；RSS 已接入。",
+      "tags": [
+        "新闻"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "dicebreaker",
+      "name": "Dicebreaker",
+      "url": "https://www.dicebreaker.com/",
+      "category": "media",
+      "lang": "en",
+      "desc": "桌游/TRPG 媒体；RSS 已接入。",
+      "tags": [
+        "媒体"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "icv2",
+      "name": "ICv2",
+      "url": "https://icv2.com/",
+      "category": "media",
+      "lang": "en",
+      "desc": "游戏/漫画/桌游产业情报；RSS 已接入。",
+      "tags": [
+        "产业"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "rpggeek",
+      "name": "RPGGeek",
+      "url": "https://rpggeek.com/",
+      "category": "media",
+      "lang": "en",
+      "desc": "BoardGameGeek 旗下 TRPG 数据库与讨论区（Cloudflare 可能拦截自动探测）。",
+      "tags": [
+        "数据库"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 403,
+      "ok": false,
+      "via": "proxy",
+      "probe_error": "HTTP 403"
+    },
+    {
+      "id": "ccfolia",
+      "name": "CCFOLIA",
+      "url": "https://ccfolia.com/",
+      "category": "cn_tool",
+      "lang": "zh",
+      "desc": "浏览器在线跑团房间/角色卡/骰子平台（B 站推荐）。",
+      "tags": [
+        "在线跑团"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 206,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "trpgline",
+      "name": "TRPGLine",
+      "url": "https://trpgline.com/zh-TW/",
+      "category": "cn_tool",
+      "lang": "zh-Hant",
+      "desc": "网页跑团平台（B 站跑团资源帖推荐）。",
+      "tags": [
+        "在线跑团"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "boluo",
+      "name": "菠萝跑团 boluo.chat",
+      "url": "https://boluo.chat/",
+      "category": "cn_tool",
+      "lang": "zh",
+      "desc": "国内可直连的网页跑团平台（B 站跑团资源帖推荐）。",
+      "tags": [
+        "在线跑团"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "proxy",
+      "probe_error": ""
+    },
+    {
+      "id": "bili-mod-report",
+      "name": "B站 · 国内 COC 跑团模组月报合集",
+      "url": "https://www.bilibili.com/video/BV1v5fZBNE93/",
+      "category": "cn_tool",
+      "lang": "zh",
+      "desc": "UP 主「尽点TRPG」的国内 COC 模组介绍合集（2026-02 发布，持续月更）。",
+      "tags": [
+        "视频",
+        "模组资讯"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    },
+    {
+      "id": "bili-sites",
+      "name": "B站 · COC 模组网站推荐",
+      "url": "https://www.bilibili.com/video/BV1ZukCBWEU5/",
+      "category": "cn_tool",
+      "lang": "zh",
+      "desc": "介绍魔都TRPG、骰声回响、BOOTH、纯美苹果园、DriveThruRPG 等模组站点（2025-11）。",
+      "tags": [
+        "视频",
+        "导航"
+      ],
+      "checked_at": "2026-12-20T13:06:10+08:00",
+      "status_code": 200,
+      "ok": true,
+      "via": "direct",
+      "probe_error": ""
+    }
+  ]
+}

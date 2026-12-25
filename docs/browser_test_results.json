@@ -1,0 +1,265 @@
+{
+ "base": "http://127.0.0.1:8793",
+ "time": "2026-12-20 13:14:06",
+ "elapsed_sec": 15.4,
+ "total": 51,
+ "passed": 51,
+ "failed": 0,
+ "results": [
+  {
+   "name": "home title",
+   "pass": true,
+   "detail": "跑团资料汇总站 · TRPG Hub"
+  },
+  {
+   "name": "home hero local items >= 2000",
+   "pass": true,
+   "detail": "2064"
+  },
+  {
+   "name": "home hero entries >= 20",
+   "pass": true,
+   "detail": "28"
+  },
+  {
+   "name": "home hero lantern == 44",
+   "pass": true,
+   "detail": "44"
+  },
+  {
+   "name": "home hero notes == 22",
+   "pass": true,
+   "detail": "22"
+  },
+  {
+   "name": "home hero intel > 300",
+   "pass": true,
+   "detail": "397"
+  },
+  {
+   "name": "home entry cards >= 20",
+   "pass": true,
+   "detail": "28"
+  },
+  {
+   "name": "home entry group chips >= 4",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "name": "home lantern chips visible",
+   "pass": true,
+   "detail": "16"
+  },
+  {
+   "name": "home lantern expand to 44",
+   "pass": true,
+   "detail": "44"
+  },
+  {
+   "name": "home notes cards == 22",
+   "pass": true,
+   "detail": "22"
+  },
+  {
+   "name": "home tools cards >= 5",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "name": "home library initial 60 items",
+   "pass": true,
+   "detail": "60"
+  },
+  {
+   "name": "home library count badge",
+   "pass": true,
+   "detail": "命中 2064 条"
+  },
+  {
+   "name": "home pager info page1",
+   "pass": true,
+   "detail": "第 1 / 35 页 · 每页 60"
+  },
+  {
+   "name": "home filter type badge all 模组/冒险",
+   "pass": true,
+   "detail": "命中 203 条"
+  },
+  {
+   "name": "home search 克苏鲁 hits > 0",
+   "pass": true,
+   "detail": "命中 19 条"
+  },
+  {
+   "name": "home pager next -> page 2",
+   "pass": true,
+   "detail": "第 2 / 35 页 · 每页 60"
+  },
+  {
+   "name": "home entry group 匕首之心",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "name": "home first entry opens via /files (200 html)",
+   "pass": true,
+   "detail": "/files/trpg1214/%E5%BC%80%E5%9B%A2%E5%8C%8501/%E5%BC%80%E5%9B%A2%E7%9B%AE%E5%BD%95.html -> 200"
+  },
+  {
+   "name": "intel title",
+   "pass": true,
+   "detail": "外部情报流 · 跑团资料汇总站"
+  },
+  {
+   "name": "intel total > 300",
+   "pass": true,
+   "detail": "397"
+  },
+  {
+   "name": "intel free > 0",
+   "pass": true,
+   "detail": "171"
+  },
+  {
+   "name": "intel initial 60 cards",
+   "pass": true,
+   "detail": "60"
+  },
+  {
+   "name": "intel more button visible",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "intel archive table has rows",
+   "pass": true,
+   "detail": "1 天归档"
+  },
+  {
+   "name": "intel source=cnmods filtered",
+   "pass": true,
+   "detail": "cards=24"
+  },
+  {
+   "name": "intel free filter shows free badges",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "name": "intel search 模组 hits > 0",
+   "pass": true,
+   "detail": "已显示 24 / 命中 24 条（库内共 397 条）"
+  },
+  {
+   "name": "intel load more -> 120",
+   "pass": true,
+   "detail": "120"
+  },
+  {
+   "name": "intel updated text",
+   "pass": true,
+   "detail": "服务端生成：2026-12-20 13:14"
+  },
+  {
+   "name": "links title",
+   "pass": true,
+   "detail": "资源导航 · 跑团资料汇总站"
+  },
+  {
+   "name": "links total >= 40",
+   "pass": true,
+   "detail": "48"
+  },
+  {
+   "name": "links ok >= 35",
+   "pass": true,
+   "detail": "40"
+  },
+  {
+   "name": "links chips >= 7",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "name": "links cards rendered >= 30",
+   "pass": true,
+   "detail": "48"
+  },
+  {
+   "name": "links status badges present",
+   "pass": true,
+   "detail": "48"
+  },
+  {
+   "name": "links category filter 开放规则",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "name": "links search github hits > 0",
+   "pass": true,
+   "detail": "显示 4 / 48"
+  },
+  {
+   "name": "sources table rows >= 18",
+   "pass": true,
+   "detail": "18"
+  },
+  {
+   "name": "sources enabled stat",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "name": "sources ok stat >= 12",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "name": "sources api docs >= 10",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "name": "sources archive table rows",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "name": "sources shows kickstarter blocked note",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile / no horizontal overflow",
+   "pass": true,
+   "detail": "overflow=0"
+  },
+  {
+   "name": "mobile /intel.html no horizontal overflow",
+   "pass": true,
+   "detail": "overflow=0"
+  },
+  {
+   "name": "mobile /links.html no horizontal overflow",
+   "pass": true,
+   "detail": "overflow=0"
+  },
+  {
+   "name": "mobile /sources.html no horizontal overflow",
+   "pass": true,
+   "detail": "overflow=0"
+  },
+  {
+   "name": "mobile no pageerror",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop no console/page errors",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

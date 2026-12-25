@@ -1,0 +1,732 @@
+{
+  "time": "2026-12-20 12:56:54",
+  "results": [
+    {
+      "name": "cnmods",
+      "url": "https://www.cnmods.net/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html",
+        "len": 832,
+        "final": "https://www.cnmods.net/",
+        "title": "魔都TRPG",
+        "feed": false,
+        "ms": 506
+      },
+      "proxy": null
+    },
+    {
+      "name": "dicecho",
+      "url": "https://www.dicecho.com/zh",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 393858,
+        "final": "https://www.dicecho.com/zh",
+        "title": "Dicecho - TRPG一站式社区",
+        "feed": false,
+        "ms": 1073
+      },
+      "proxy": null
+    },
+    {
+      "name": "dicecho-scenario",
+      "url": "https://www.dicecho.com/zh/scenario",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 241457,
+        "final": "https://www.dicecho.com/zh/scenario",
+        "title": "TRPG 模组列表与搜索｜按评价和评分找模组 | Dicecho",
+        "feed": false,
+        "ms": 931
+      },
+      "proxy": null
+    },
+    {
+      "name": "dicecho-en",
+      "url": "https://www.dicecho.com/en",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 398027,
+        "final": "https://www.dicecho.com/en",
+        "title": "Dicecho - TRPG Community Platform",
+        "feed": false,
+        "ms": 1225
+      },
+      "proxy": null
+    },
+    {
+      "name": "trow",
+      "url": "http://www.goddessfantasy.net/bbs/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=UTF-8",
+        "len": 13914,
+        "final": "https://www.goddessfantasy.net/bbs/",
+        "title": "登录",
+        "feed": false,
+        "ms": 2650
+      },
+      "proxy": null
+    },
+    {
+      "name": "pure-egg",
+      "url": "https://www.pureegg.com/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 114134,
+        "final": "https://www.pureegg.com/",
+        "title": "Pureegg",
+        "feed": false,
+        "ms": 1957
+      },
+      "proxy": null
+    },
+    {
+      "name": "drivethrurpg-home",
+      "url": "https://www.drivethrurpg.com/en",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5517,
+        "final": "https://www.drivethrurpg.com/en",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1043
+      },
+      "proxy": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "ms": 3088
+      }
+    },
+    {
+      "name": "drivethrurpg-rss",
+      "url": "https://www.drivethrurpg.com/en/rss",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5535,
+        "final": "https://www.drivethrurpg.com/en/rss",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1668
+      },
+      "proxy": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "ms": 3001
+      }
+    },
+    {
+      "name": "drivethrurpg-rss2",
+      "url": "https://www.drivethrurpg.com/rss.php",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/xml;charset=UTF-8",
+        "len": 28585,
+        "final": "https://www.drivethrurpg.com/rss.php",
+        "title": "DriveThruRPG.com Newest Items",
+        "feed": true,
+        "ms": 4700
+      },
+      "proxy": null
+    },
+    {
+      "name": "dmsguild",
+      "url": "https://www.dmsguild.com/en",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5507,
+        "final": "https://www.dmsguild.com/en",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 867
+      },
+      "proxy": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5393,
+        "final": "https://www.dmsguild.com/en",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 723
+      }
+    },
+    {
+      "name": "kickstarter-rss",
+      "url": "https://www.kickstarter.com/discover/advanced?category_id=13&format=rss",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5745,
+        "final": "https://www.kickstarter.com/discover/advanced?category_id=13&format=rss",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 938
+      },
+      "proxy": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "ms": 3049
+      }
+    },
+    {
+      "name": "kickstarter-rss2",
+      "url": "https://www.kickstarter.com/discover/advanced?category_id=13&sort=newest&format=rss",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5811,
+        "final": "https://www.kickstarter.com/discover/advanced?category_id=13&sort=newest&format=rss",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 2107
+      },
+      "proxy": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "ms": 3026
+      }
+    },
+    {
+      "name": "humble-books",
+      "url": "https://www.humblebundle.com/books",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 400000,
+        "final": "https://www.humblebundle.com/books",
+        "title": "Books",
+        "feed": false,
+        "ms": 3101
+      },
+      "proxy": null
+    },
+    {
+      "name": "humble-rss",
+      "url": "https://www.humblebundle.com/rss/books",
+      "direct": {
+        "ok": false,
+        "status": 404,
+        "ct": "text/html; charset=utf-8",
+        "len": 116595,
+        "final": "https://www.humblebundle.com/rss/books",
+        "title": "Humble Bundle",
+        "feed": false,
+        "ms": 1906
+      },
+      "proxy": {
+        "ok": false,
+        "status": 404,
+        "ct": "text/html; charset=utf-8",
+        "len": 116989,
+        "final": "https://www.humblebundle.com/rss/books",
+        "title": "Humble Bundle",
+        "feed": false,
+        "ms": 11100
+      }
+    },
+    {
+      "name": "humble-blog-rss",
+      "url": "https://www.humblebundle.com/blog/rss",
+      "direct": {
+        "ok": false,
+        "status": 404,
+        "ct": "text/html; charset=utf-8",
+        "len": 116592,
+        "final": "https://www.humblebundle.com/blog/rss",
+        "title": "Humble Bundle",
+        "feed": false,
+        "ms": 2624
+      },
+      "proxy": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "ms": 5036
+      }
+    },
+    {
+      "name": "itch-physical",
+      "url": "https://itch.io/games/physical-games/newest",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "ms": 30028
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html",
+        "len": 84404,
+        "final": "https://itch.io/games/newest",
+        "title": "Latest games - itch.io",
+        "feed": false,
+        "ms": 6124
+      }
+    },
+    {
+      "name": "itch-physical-xml",
+      "url": "https://itch.io/games/physical-games/newest.xml",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "ms": 30016
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "application/xml",
+        "len": 26909,
+        "final": "https://itch.io/games/newest.xml",
+        "title": "Latest games - itch.io",
+        "feed": true,
+        "ms": 5575
+      }
+    },
+    {
+      "name": "itch-tabletop",
+      "url": "https://itch.io/games/tag-tabletop/newest",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "ms": 30009
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html",
+        "len": 96323,
+        "final": "https://itch.io/games/newest/tag-tabletop",
+        "title": "Latest games tagged Tabletop - itch.io",
+        "feed": false,
+        "ms": 6890
+      }
+    },
+    {
+      "name": "itch-tabletop-xml",
+      "url": "https://itch.io/games/tag-tabletop/newest.xml",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "ms": 30018
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "application/xml",
+        "len": 30575,
+        "final": "https://itch.io/games/newest/tag-tabletop.xml",
+        "title": "Latest games tagged Tabletop - itch.io",
+        "feed": true,
+        "ms": 4572
+      }
+    },
+    {
+      "name": "itch-rss",
+      "url": "https://itch.io/games/physical-games.rss",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "ms": 30006
+      },
+      "proxy": {
+        "ok": false,
+        "status": 404,
+        "ct": "text/html",
+        "len": 7962,
+        "final": "https://itch.io/games/physical-games.rss",
+        "title": "itch.io",
+        "feed": false,
+        "ms": 2166
+      }
+    },
+    {
+      "name": "bundleofholding-rss",
+      "url": "https://bundleofholding.com/rss",
+      "direct": {
+        "ok": false,
+        "status": 404,
+        "ct": "text/html; charset=UTF-8",
+        "len": 7409,
+        "final": "https://bundleofholding.com/rss",
+        "title": "Bundle of Holding - Error",
+        "feed": false,
+        "ms": 1908
+      },
+      "proxy": {
+        "ok": false,
+        "status": 404,
+        "ct": "text/html; charset=UTF-8",
+        "len": 7409,
+        "final": "https://bundleofholding.com/rss",
+        "title": "Bundle of Holding - Error",
+        "feed": false,
+        "ms": 4615
+      }
+    },
+    {
+      "name": "bundleofholding",
+      "url": "https://bundleofholding.com/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=UTF-8",
+        "len": 92232,
+        "final": "https://bundleofholding.com/presents/RogueTrader",
+        "title": "Rogue Trader",
+        "feed": false,
+        "ms": 5153
+      },
+      "proxy": null
+    },
+    {
+      "name": "enworld-rss",
+      "url": "https://www.enworld.org/forums/-/index.rss",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "application/rss+xml; charset=utf-8",
+        "len": 146668,
+        "final": "https://www.enworld.org/forums/-/index.rss",
+        "title": "EN World D&amp;D &amp; Tabletop RPG News &amp; Reviews",
+        "feed": true,
+        "ms": 6289
+      },
+      "proxy": null
+    },
+    {
+      "name": "rpgnet",
+      "url": "https://www.rpg.net/",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 6042,
+        "final": "https://www.rpg.net/",
+        "title": "Attention Required! | Cloudflare",
+        "feed": false,
+        "ms": 2060
+      },
+      "proxy": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5387,
+        "final": "https://www.rpg.net/",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 938
+      }
+    },
+    {
+      "name": "rpggeek-rss",
+      "url": "https://rpggeek.com/rss",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5503,
+        "final": "https://rpggeek.com/rss",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1419
+      },
+      "proxy": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5389,
+        "final": "https://rpggeek.com/rss",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1604
+      }
+    },
+    {
+      "name": "reddit-rpg-rss",
+      "url": "https://www.reddit.com/r/rpg/new/.rss",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+        "ms": 47
+      },
+      "proxy": {
+        "ok": false,
+        "status": 404,
+        "ct": "application/atom+xml; charset=UTF-8",
+        "len": 266,
+        "final": "https://www.reddit.com/r/rpg/new/.rss",
+        "title": "Not Found",
+        "feed": true,
+        "ms": 545
+      }
+    },
+    {
+      "name": "reddit-coc-rss",
+      "url": "https://www.reddit.com/r/callofcthulhu/new/.rss",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+        "ms": 41
+      },
+      "proxy": {
+        "ok": false,
+        "status": 429,
+        "ct": "",
+        "len": 0,
+        "final": "https://www.reddit.com/r/callofcthulhu/new/.rss",
+        "title": "",
+        "feed": false,
+        "ms": 2916
+      }
+    },
+    {
+      "name": "github-tabletop-atom",
+      "url": "https://github.com/topics/tabletop-rpg.atom",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "TimeoutError: The read operation timed out",
+        "ms": 15189
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 154604,
+        "final": "https://github.com/topics",
+        "title": "Open Source, AI &amp; Coding Topics on GitHub · GitHub",
+        "feed": false,
+        "ms": 11472
+      }
+    },
+    {
+      "name": "github-trpg-atom",
+      "url": "https://github.com/topics/trpg.atom",
+      "direct": {
+        "ok": false,
+        "status": 0,
+        "error": "TimeoutError: The read operation timed out",
+        "ms": 15209
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 154605,
+        "final": "https://github.com/topics",
+        "title": "Open Source, AI &amp; Coding Topics on GitHub · GitHub",
+        "feed": false,
+        "ms": 12735
+      }
+    },
+    {
+      "name": "github-tabletop-search",
+      "url": "https://api.github.com/search/repositories?q=trpg+tool&sort=updated&per_page=5",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "application/json; charset=utf-8",
+        "len": 30996,
+        "final": "https://api.github.com/search/repositories?q=trpg+tool&sort=updated&per_page=5",
+        "title": "",
+        "feed": false,
+        "ms": 948
+      },
+      "proxy": null
+    },
+    {
+      "name": "open5e",
+      "url": "https://open5e.com/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html;charset=utf-8",
+        "len": 102113,
+        "final": "https://open5e.com/",
+        "title": "Open5e",
+        "feed": false,
+        "ms": 2228
+      },
+      "proxy": null
+    },
+    {
+      "name": "5esrd",
+      "url": "https://5esrd.com/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html",
+        "len": 56307,
+        "final": "https://5esrd.com/",
+        "title": "5eSRD",
+        "feed": false,
+        "ms": 2397
+      },
+      "proxy": null
+    },
+    {
+      "name": "d20srd",
+      "url": "https://www.d20srd.org/",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 4931,
+        "final": "https://www.d20srd.org/",
+        "title": "Attention Required! | Cloudflare",
+        "feed": false,
+        "ms": 1121
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=UTF-8",
+        "len": 4281,
+        "final": "https://www.d20srd.org/",
+        "title": "The Hypertext d20 SRD (v3.5, 5e & Pathfinder d20 System Reference Document) :: d20srd.org",
+        "feed": false,
+        "ms": 5887
+      }
+    },
+    {
+      "name": "foundryvtt",
+      "url": "https://foundryvtt.com/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 19097,
+        "final": "https://foundryvtt.com/",
+        "title": "Home | Foundry Virtual Tabletop",
+        "feed": false,
+        "ms": 2092
+      },
+      "proxy": null
+    },
+    {
+      "name": "owlbear",
+      "url": "https://www.owlbear.rodeo/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html",
+        "len": 1310,
+        "final": "https://www.owlbear.rodeo/",
+        "title": "Owlbear Rodeo",
+        "feed": false,
+        "ms": 1443
+      },
+      "proxy": null
+    },
+    {
+      "name": "roll20",
+      "url": "https://roll20.net/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html;charset=utf-8",
+        "len": 86749,
+        "final": "https://roll20.net/",
+        "title": "Roll20：適用於《龍與地下城》（D&amp;D）及桌上角色扮演遊戲（RPG）的免費虛擬桌遊平台（VTT）",
+        "feed": false,
+        "ms": 1156
+      },
+      "proxy": null
+    },
+    {
+      "name": "daggerheart-srd",
+      "url": "https://www.daggerheart.com/",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5457,
+        "final": "https://www.daggerheart.com/",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1650
+      },
+      "proxy": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=UTF-8",
+        "len": 399021,
+        "final": "https://www.daggerheart.com/",
+        "title": "Daggerheart - Daggerheart",
+        "feed": false,
+        "ms": 21504
+      }
+    },
+    {
+      "name": "paizo",
+      "url": "https://paizo.com/",
+      "direct": {
+        "ok": true,
+        "status": 200,
+        "ct": "text/html; charset=utf-8",
+        "len": 400000,
+        "final": "https://paizo.com/",
+        "title": "Home of the Pathfinder and Starfinder RPGs. The Golem’s Got It! | Paizo",
+        "feed": false,
+        "ms": 19769
+      },
+      "proxy": null
+    },
+    {
+      "name": "storytellersvault",
+      "url": "https://www.storytellersvault.com/",
+      "direct": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5530,
+        "final": "https://www.storytellersvault.com/",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1541
+      },
+      "proxy": {
+        "ok": false,
+        "status": 403,
+        "ct": "text/html; charset=UTF-8",
+        "len": 5415,
+        "final": "https://www.storytellersvault.com/",
+        "title": "Just a moment...",
+        "feed": false,
+        "ms": 1887
+      }
+    }
+  ]
+}
